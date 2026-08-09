@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>figma</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="checkout.css">
+
+    
+</head>
+<body>
+
+     <div class="prod-detail-page-scope">
+  
+  <!-- SECTION 1: Header / Navbar -->
+<header class="navbar">
+    <div class="logo-container">
+        <img src="./img/img-1.png" alt="logo" class="logo-icon">
+        <span class="logo-text">Furniro</span>
+    </div>
+
+    <!-- Mobile Dropdown Wrapper -->
+    <div class="nav-menu-wrapper" id="navMenu">
+        <nav class="nav-links">
+            <span class="active">Home</span>
+            <span>Shop</span>
+            <span>About</span>
+            <span>Contact</span>
+        </nav>
+        <div class="nav-icons">
+            <a href="#"><i class="fa-regular fa-user"></i></a>
+            <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+            <a href="#"><i class="fa-regular fa-heart"></i></a>
+            <a href="javascript:void(0)" id="cart-icon"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+    </div>
+
+    <!-- Hamburger Button -->
+    <button class="hamburger-btn" id="menuToggle" aria-label="Toggle Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+</header>
+
+
+  <!-- Page Banner Section -->
+  <section class="checkout-banner-section">
+    <div class="checkout-banner-content">
+      <img src="./img/img-1.png" alt="Logo">
+      <h1>Checkout</h1>
+      <p><a href="#">Home</a> &gt; <span>Checkout</span></p>
+    </div>
+  </section>
+
+  <!-- Main Checkout Section -->
+  <section class="checkout-main-section">
+    <div class="checkout-container">
+      
+      <!-- Left Column: Billing Details -->
+      <div class="billing-details-col">
+        <h2>Billing details</h2>
+        <form class="billing-form">
+          <div class="form-row-double">
+            <div class="form-group">
+              <label>First Name</label>
+              <input type="text">
+            </div>
+            <div class="form-group">
+              <label>Last Name</label>
+              <input type="text">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Company Name (Optional)</label>
+            <input type="text">
+          </div>
+
+          <div class="form-group">
+            <label>Country / Region</label>
+            <select>
+              <option>Sri Lanka</option>
+              <option>Pakistan</option>
+              <option>India</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Street address</label>
+            <input type="text">
+          </div>
+
+          <div class="form-group">
+            <label>Town / City</label>
+            <input type="text">
+          </div>
+
+          <div class="form-group">
+            <label>Province</label>
+            <select>
+              <option>Western Province</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>ZIP code</label>
+            <input type="text">
+          </div>
+
+          <div class="form-group">
+            <label>Phone</label>
+            <input type="text">
+          </div>
+
+          <div class="form-group">
+            <label>Email address</label>
+            <input type="email">
+          </div>
+
+          <div class="form-group">
+            <input type="text" placeholder="Additional information">
+          </div>
+        </form>
+      </div>
+
+      <!-- Right Column: Order Summary -->
+      <div class="order-summary-col">
+        <div class="order-summary-box">
+          <div class="summary-header-row">
+            <h3>Product</h3>
+            <h3>Subtotal</h3>
+          </div>
+          
+          <div class="summary-item-row">
+            <p>Asgaard sofa <span><i class="fa-solid fa-xmark"></i> 1</span></p>
+            <p class="item-price">Rs. 250,000.00</p>
+          </div>
+
+          <div class="summary-subtotal-row">
+            <p>Subtotal</p>
+            <p class="item-price">Rs. 250,000.00</p>
+          </div>
+
+          <div class="summary-total-row">
+            <p>Total</p>
+            <p class="total-price">Rs. 250,000.00</p>
+          </div>
+
+          <hr class="summary-divider">
+
+          <div class="payment-options">
+            <div class="payment-option-item">
+              <input type="radio" name="payment" checked id="bank">
+              <label for="bank" class="bold-label">Direct Bank Transfer</label>
+            </div>
+            <p class="payment-desc">Make your payment directly into our bank account. Please use your Order ID as the payment reference. Your order will not be shipped until the funds have cleared in our account.</p>
+            
+            <div class="payment-option-item radio-sub">
+              <input type="radio" name="payment" id="direct-bank">
+              <label for="direct-bank">Direct Bank Transfer</label>
+            </div>
+            <div class="payment-option-item radio-sub">
+              <input type="radio" name="payment" id="cod">
+              <label for="cod">Cash On Delivery</label>
+            </div>
+
+            <p class="privacy-text">Your personal data will be used to support your experience throughout this website, to manage access to your account, and for other purposes described in our <strong>privacy policy</strong>.</p>
+          </div>
+
+          <button class="place-order-btn">Place order</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Features Highlight Bar -->
+  <section class="prod-detail-features-bar">
+    <div class="prod-detail-features-container">
+      <div class="prod-detail-feature-box">
+        <i class="fa-solid fa-trophy"></i>
+        <div>
+          <h4>High Quality</h4>
+          <p>crafted from top materials</p>
+        </div>
+      </div>
+      <div class="prod-detail-feature-box">
+        <i class="fa-solid fa-check-circle"></i>
+        <div>
+          <h4>Warranty Protection</h4>
+          <p>Over 2 years</p>
+        </div>
+      </div>
+      <div class="prod-detail-feature-box">
+        <i class="fa-solid fa-shipping-fast"></i>
+        <div>
+          <h4>Free Shipping</h4>
+          <p>Order over 150 $</p>
+        </div>
+      </div>
+      <div class="prod-detail-feature-box">
+        <i class="fa-solid fa-headset"></i>
+        <div>
+          <h4>24 / 7 Support</h4>
+          <p>Dedicated support</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="prod-detail-footer">
+    <div class="prod-detail-footer-container">
+      <div class="prod-detail-footer-col brand">
+        <h3>Furniro.</h3>
+        <p>400 University Drive Suite 200 Coral Gables,<br>FL 33134 USA</p>
+      </div>
+      <div class="prod-detail-footer-col">
+        <h4>Links</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Shop</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="prod-detail-footer-col">
+        <h4>Help</h4>
+        <ul>
+          <li><a href="#">Payment Options</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Privacy Policies</a></li>
+        </ul>
+      </div>
+      <div class="prod-detail-footer-col newsletter">
+        <h4>Newsletter</h4>
+        <form>
+          <input type="email" placeholder="Enter Your Email Address"required>
+          <button type="submit">SUBSCRIBE</button>
+        </form>
+      </div>
+    </div>
+    <div class="prod-detail-footer-bottom">
+      <p>2023 furino. All rights reserved</p>
+    </div>
+  </footer>
+</div> 
+
+  <!-- Cart Drawer Overlay -->
+   <div class="cart-sidebar-overlay" id="cart-drawer">
+       <div class="cart-sidebar-drawer">
+         <div class="drawer-header">
+           <h3>Shopping Cart</h3>
+           <button class="close-drawer-btn" id="close-cart-btn">
+               <i class="fa-solid fa-bag-shopping" style="color: #9F9F9F;"></i>
+           </button>
+         </div>
+         <hr class="drawer-divider">
+         
+         <div class="drawer-items-list">
+           <!-- Cart Item 1 -->
+           <div class="drawer-item">
+             <div class="drawer-item-img">
+               <img src="./img/img-29.png" alt="Syltherine">
+             </div>
+             <div class="drawer-item-details">
+               <h4>Syltherine</h4>
+               <p>1 <span class="multiply-sign">X</span> <span class="price-highlight">Rs. 250,000.00</span></p>
+             </div>
+             <button class="drawer-delete"><i class="fa-solid fa-circle-xmark"></i></button>
+           </div>
+
+           <!-- Cart Item 2 -->
+           <div class="drawer-item">
+             <div class="drawer-item-img">
+               <img src="./img/img-32.jpeg" alt="Leviosa">
+             </div>
+             <div class="drawer-item-details">
+               <h4>Leviosa</h4>
+               <p>1 <span class="multiply-sign">X</span> <span class="price-highlight">Rs. 270,000.00</span></p>
+             </div>
+             <button class="drawer-delete"><i class="fa-solid fa-circle-xmark"></i></button>
+           </div>
+         </div>
+
+         <div class="drawer-footer-section">
+           <div class="drawer-subtotal-row">
+             <span>Subtotal</span>
+             <span class="subtotal-amount">Rs. 520,000.00</span>
+           </div>
+           <hr class="drawer-divider-bottom">
+           <div class="drawer-buttons-row">
+             <a href="#" class="drawer-btn">Cart</a>
+             <a href="#" class="drawer-btn">Checkout</a>
+             <a href="#" class="drawer-btn">Comparison</a>
+           </div>
+         </div>
+       </div>
+   </div>
+
+
+ <script defer src="checkout.js"></script>
+    
+</body>
+</html>

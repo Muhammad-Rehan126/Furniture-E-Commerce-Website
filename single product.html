@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>figma</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="single product.css">
+    
+</head>
+<body>
+  <!-- SECTION 1: Header / Navbar -->
+<header class="navbar">
+    <div class="logo-container">
+        <img src="./img/img-1.png" alt="logo" class="logo-icon">
+        <span class="logo-text">Furniro</span>
+    </div>
+
+    <!-- Mobile Dropdown Wrapper -->
+    <div class="nav-menu-wrapper" id="navMenu">
+        <nav class="nav-links">
+            <span class="active">Home</span>
+            <span>Shop</span>
+            <span>About</span>
+            <span>Contact</span>
+        </nav>
+        <div class="nav-icons">
+            <a href="#"><i class="fa-regular fa-user"></i></a>
+            <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+            <a href="#"><i class="fa-regular fa-heart"></i></a>
+            <a href="javascript:void(0)" id="cart-icon"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+    </div>
+
+    <!-- Hamburger Button -->
+    <button class="hamburger-btn" id="menuToggle" aria-label="Toggle Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+</header>
+
+
+  <!-- Breadcrumb Section -->
+  <section class="breadcrumb-bar">
+    <div class="breadcrumb-container">
+      <span>Home</span> <i class="fa-solid fa-angle-right"></i>
+      <span>Shop</span> <i class="fa-solid fa-angle-right"></i>
+      <span class="current-page">Asgaard sofa</span>
+    </div>
+  </section>
+
+  <!-- Main Product Section -->
+  <section class="single-product-section">
+    <div class="product-container">
+      
+      <!-- Left Gallery Section -->
+      <div class="product-gallery">
+        <div class="thumbnail-list">
+          <div class="thumb-box"><img src="./img/img-25.png" alt="Thumb 1"></div>
+          <div class="thumb-box"><img src="./img/img-26.png" alt="Thumb 2"></div>
+          <div class="thumb-box"><img src="./img/img-27.png" alt="Thumb 3"></div>
+          <div class="thumb-box"><img src="./img/img-28.png" alt="Thumb 4"></div>
+        </div>
+        <div class="main-image-box">
+          <img src="./img/img-29.png" alt="Asgaard sofa">
+        </div>
+      </div>
+
+      <!-- Right Product Details Section -->
+      <div class="product-info">
+        <h1>Asgaard sofa</h1>
+        <p class="product-price">Rs. 250,000.00</p>
+        
+        <div class="rating-box">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star-half-stroke"></i>
+          </div>
+          <span class="divider-line">|</span>
+          <span class="reviews-count">5 Customer Review</span>
+        </div>
+
+        <p class="product-description">
+          Setting the bar as one of the loudest speakers in its class, the Kilburn is a compact, stout-hearted hero with a well-balanced audio which boasts a clear midrange and extended highs for a sound.
+        </p>
+
+        <div class="option-group">
+          <label>Size</label>
+          <div class="size-options">
+            <button class="size-btn active">L</button>
+            <button class="size-btn">XL</button>
+            <button class="size-btn">XS</button>
+          </div>
+        </div>
+
+        <div class="option-group">
+          <label>Color</label>
+          <div class="color-options">
+            <span class="color-circle purple"></span>
+            <span class="color-circle black"></span>
+            <span class="color-circle gold active"></span>
+          </div>
+        </div>
+
+        <div class="action-row">
+          <div class="quantity-selector">
+            <button>-</button>
+            <span>1</span>
+            <button>+</button>
+          </div>
+          <button class="cart-btn">Add To Cart</button>
+          <button class="compare-btn">+ Compare</button>
+        </div>
+
+        <div class="product-meta">
+          <div class="meta-row">
+            <span class="meta-label">SKU</span>
+            <span class="meta-colon">:</span>
+            <span class="meta-val">SS001</span>
+          </div>
+          <div class="meta-row">
+            <span class="meta-label">Category</span>
+            <span class="meta-colon">:</span>
+            <span class="meta-val">Sofas</span>
+          </div>
+          <div class="meta-row">
+            <span class="meta-label">Tags</span>
+            <span class="meta-colon">:</span>
+            <span class="meta-val">Sofa, Chair, Home, Shop</span>
+          </div>
+          <div class="meta-row">
+            <span class="meta-label">Share</span>
+            <span class="meta-colon">:</span>
+            <div class="social-icons">
+              <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+    <!-- 1. Product Description Tabs Section -->
+  <section class="description-section">
+    <div class="tabs-header">
+      <span class="tab-item active">Description</span>
+      <span class="tab-item">Additional Information</span>
+      <span class="tab-item">Reviews [5]</span>
+    </div>
+    
+    <div class="tabs-content">
+      <p>Embodying the raw, wayward spirit of rock 'n' roll, the Kilburn portable active stereo speaker takes the unmistakable look and sound of Marshall, unplugs the chords, and takes the show on the road.</p>
+      <p>Weighing in under 7 pounds, the Kilburn is a lightweight piece of vintage styled engineering. Setting the bar as one of the loudest speakers in its class, the Kilburn is a compact, stout-hearted hero with a well-balanced audio which boasts a clear midrange and extended highs for a sound that is both articulate and pronounced. The analogue knobs allow you to fine tune the controls to your personal preferences while the guitar-influenced leather strap enables easy and stylish travel.</p>
+    </div>
+
+    <div class="description-images">
+      <div class="desc-img-box"><img src="./img/img-30.jpeg" alt="Sofa View 1"></div>
+      <div class="desc-img-box"><img src="./img/img-31.jpeg" alt="Sofa View 2"></div>
+    </div>
+  </section>
+
+  <section class="related-products-section">
+  <h2>Related Products</h2>
+  
+  <div class="products-grid">
+    
+    <!-- Product 1: Syltherine -->
+    <div class="product-card">
+      <div class="card-image-box">
+        <img src="./img/image 6 (2).png" alt="Syltherine">
+        <span class="badge discount">-30%</span>
+      </div>
+      <div class="card-content">
+        <h3>Syltherine</h3>
+        <p class="subtitle">Stylish cafe chair</p>
+        <div class="price-box">
+          <span class="current-price">Rp 2.500.000</span>
+          <span class="old-price">Rp 3.500.000</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 2: Leviosa -->
+    <div class="product-card">
+      <div class="card-image-box">
+        <img src="./img/WhatsApp Image 2026-07-22 at 9.10.57 AM.jpeg" alt="Leviosa">
+      </div>
+      <div class="card-content">
+        <h3>Leviosa</h3>
+        <p class="subtitle">Stylish cafe chair</p>
+        <div class="price-box">
+          <span class="current-price">Rp 2.500.000</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 3: Lolito -->
+    <div class="product-card">
+      <div class="card-image-box">
+        <img src="./img/image 7 (2).png" alt="Lolito">
+        <span class="badge discount">-50%</span>
+      </div>
+      <div class="card-content">
+        <h3>Lolito</h3>
+        <p class="subtitle">Luxury big sofa</p>
+        <div class="price-box">
+          <span class="current-price">Rp 7.000.000</span>
+          <span class="old-price">Rp 14.000.000</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 4: Respira -->
+    <div class="product-card">
+      <div class="card-image-box">
+        <img src="./img/Images.png" alt="Respira">
+        <span class="badge new">New</span>
+      </div>
+      <div class="card-content">
+        <h3>Respira</h3>
+        <p class="subtitle">Outdoor bar table and stool</p>
+        <div class="price-box">
+          <span class="current-price">Rp 500.000</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="show-more-container">
+    <button class="show-more-btn">Show More</button>
+  </div>
+</section>
+
+  <!-- 3. Footer Section -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      
+      <div class="footer-col brand-col">
+        <h3>Funiro.</h3>
+        <p>400 University Drive Suite 200 Coral Gables,<br>FL 33134 USA</p>
+      </div>
+
+      <div class="footer-col links-col">
+        <h4>Links</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Shop</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col help-col">
+        <h4>Help</h4>
+        <ul>
+          <li><a href="#">Payment Options</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Privacy Policies</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col newsletter-col">
+        <h4>Newsletter</h4>
+        <form>
+          <input type="email" placeholder="Enter Your Email Address"required>
+          <button type="submit">SUBSCRIBE</button>
+        </form>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>2023 furino. All rights reserved</p>
+    </div>
+  </footer>
+
+
+
+  <!-- Cart Drawer Overlay -->
+   <div class="cart-sidebar-overlay" id="cart-drawer">
+       <div class="cart-sidebar-drawer">
+         <div class="drawer-header">
+           <h3>Shopping Cart</h3>
+           <button class="close-drawer-btn" id="close-cart-btn">
+               <i class="fa-solid fa-bag-shopping" style="color: #9F9F9F;"></i>
+           </button>
+         </div>
+         <hr class="drawer-divider">
+         
+         <div class="drawer-items-list">
+           <!-- Cart Item 1 -->
+           <div class="drawer-item">
+             <div class="drawer-item-img">
+               <img src="./img/img-29.png" alt="Syltherine">
+             </div>
+             <div class="drawer-item-details">
+               <h4>Syltherine</h4>
+               <p>1 <span class="multiply-sign">X</span> <span class="price-highlight">Rs. 250,000.00</span></p>
+             </div>
+             <button class="drawer-delete"><i class="fa-solid fa-circle-xmark"></i></button>
+           </div>
+
+           <!-- Cart Item 2 -->
+           <div class="drawer-item">
+             <div class="drawer-item-img">
+               <img src="./img/img-32.jpeg" alt="Leviosa">
+             </div>
+             <div class="drawer-item-details">
+               <h4>Leviosa</h4>
+               <p>1 <span class="multiply-sign">X</span> <span class="price-highlight">Rs. 270,000.00</span></p>
+             </div>
+             <button class="drawer-delete"><i class="fa-solid fa-circle-xmark"></i></button>
+           </div>
+         </div>
+
+         <div class="drawer-footer-section">
+           <div class="drawer-subtotal-row">
+             <span>Subtotal</span>
+             <span class="subtotal-amount">Rs. 520,000.00</span>
+           </div>
+           <hr class="drawer-divider-bottom">
+           <div class="drawer-buttons-row">
+             <a href="#" class="drawer-btn">Cart</a>
+             <a href="#" class="drawer-btn">Checkout</a>
+             <a href="#" class="drawer-btn">Comparison</a>
+           </div>
+         </div>
+       </div>
+   </div>
+
+
+    <script defer src="single product.js"></script>
+
+
+
+</body>
+</html>

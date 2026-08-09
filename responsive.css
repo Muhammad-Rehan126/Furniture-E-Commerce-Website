@@ -1,0 +1,256 @@
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: #000;
+  transition: 0.3s ease;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .prod-detail-header,
+  .navbar,
+  .header {
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 16px 20px;
+    position: relative;
+  }
+
+  .prod-detail-logo-area,
+  .logo-container,
+  .logo {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .prod-detail-nav,
+  .nav-links,
+  .prod-detail-header-icons,
+  .nav-icons,
+  .header-icons {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding-top: 8px;
+  }
+
+  .prod-detail-nav.open,
+  .nav-links.open,
+  .prod-detail-header-icons.open,
+  .nav-icons.open,
+  .header-icons.open {
+    display: flex;
+  }
+
+  .prod-detail-nav a,
+  .nav-links a,
+  .prod-detail-header-icons a,
+  .nav-icons a,
+  .header-icons a {
+    font-size: 15px;
+  }
+
+  .hero-section {
+    height: auto;
+    min-height: 60vh;
+    justify-content: center;
+    padding: 30px 20px;
+  }
+
+  .hero-box {
+    max-width: 100%;
+    padding: 24px;
+  }
+
+  .hero-box h1 {
+    font-size: 28px;
+  }
+
+  .range-container,
+  .products-grid,
+  .features-container {
+    grid-template-columns: 1fr;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .footer-container,
+  .prod-detail-footer-container,
+  .product-comp-footer-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  .range-card {
+    width: 100%;
+  }
+
+  .product-card img,
+  .range-card img {
+    height: 260px;
+  }
+
+  .rooms {
+    flex-direction: column;
+    padding: 40px 20px;
+    gap: 30px;
+  }
+
+  .rooms-left,
+  .rooms-right {
+    width: 100%;
+  }
+
+  .slide {
+    min-width: 100%;
+    height: 380px;
+  }
+
+  .rooms-left h2 {
+    font-size: 30px;
+    line-height: 40px;
+  }
+
+  .contact-content-grid,
+  .checkout-container,
+  .cart-wrapper {
+    grid-template-columns: 1fr;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .contact-info-col,
+  .order-summary-box,
+  .cart-totals-box {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .shop-filter-bar {
+    padding: 20px;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .filter-left,
+  .filter-right,
+  .control-group {
+    flex-wrap: wrap;
+  }
+
+  .pagination {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 600px) {
+  .prod-detail-header,
+  .navbar,
+  .header {
+    padding: 14px 16px;
+  }
+
+  .hero-section {
+    min-height: 50vh;
+    padding: 20px 16px;
+  }
+
+  .hero-box {
+    padding: 18px;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .range-card img,
+  .product-card img {
+    height: 220px;
+  }
+
+  .footer-container,
+  .prod-detail-footer-container,
+  .product-comp-footer-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding-bottom: 24px;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .newsletter-form input {
+    width: 100%;
+    margin-bottom: 8px;
+    margin-right: 0;
+  }
+
+  .footer-col,
+  .prod-detail-footer-col,
+  .product-comp-footer-col {
+    margin-bottom: 12px;
+  }
+
+  .footer-col h2,
+  .footer-col h3,
+  .footer-col h4,
+  .prod-detail-footer-col h3,
+  .prod-detail-footer-col h4,
+  .product-comp-footer-col h3,
+  .product-comp-footer-col h4 {
+    margin-bottom: 14px;
+  }
+
+  .footer-col ul li,
+  .prod-detail-footer-col ul li,
+  .product-comp-footer-col ul li {
+    margin-bottom: 10px;
+  }
+
+  .prod-detail-footer-col.newsletter input {
+    width: 100%;
+  }
+
+  .contact-form input,
+  .contact-form textarea,
+  .form-group input,
+  .form-group select {
+    height: 56px;
+  }
+
+  .checkout-btn,
+  .show-more-btn,
+  .add-to-cart-btn {
+    width: 100%;
+    text-align: center;
+  }
+}

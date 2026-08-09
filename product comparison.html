@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>figma</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="product comparison.css">
+
+</head>
+<body>
+    
+  
+ <!-- SECTION 1: Header / Navbar -->
+<header class="navbar">
+    <div class="logo-container">
+        <img src="./img/img-1.png" alt="logo" class="logo-icon">
+        <span class="logo-text">Furniro</span>
+    </div>
+
+    <!-- Mobile Dropdown Wrapper -->
+    <div class="nav-menu-wrapper" id="navMenu">
+        <nav class="nav-links">
+            <span class="active">Home</span>
+            <span>Shop</span>
+            <span>About</span>
+            <span>Contact</span>
+        </nav>
+        <div class="nav-icons">
+            <a href="#"><i class="fa-regular fa-user"></i></a>
+            <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+            <a href="#"><i class="fa-regular fa-heart"></i></a>
+            <a href="javascript:void(0)" id="cart-icon"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+    </div>
+
+    <!-- Hamburger Button -->
+    <button class="hamburger-btn" id="menuToggle" aria-label="Toggle Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+</header>
+
+
+    
+  <!-- Banner Section -->
+  <section class="product-comp-banner">
+    <div class="product-comp-banner-content">
+      <div class="product-comp-banner-logo">
+        <img src="./img/img-1.png" alt="Furniro">
+      </div>
+      <h1>Product Comparison</h1>
+      <p>Home <span>></span> Comparison</p>
+    </div>
+  </section>
+
+  <!-- Comparison Top Selection Section -->
+  <section class="product-comp-top-selection">
+    <div class="product-comp-container">
+      
+      <!-- Col 1: Go to Product -->
+      <div class="product-comp-col-intro">
+        <h3>Go to Product<br>page for more<br>Products</h3>
+        <a href="#" class="product-comp-more-btn"><span>Show More</span></a>
+      </div>
+
+      <!-- Col 2: Product 1 (Asgaard sofa) -->
+      <div class="product-comp-item-card">
+        <div class="product-comp-card-img">
+          <img src="./img/img-29.png" alt="Asgaard sofa">
+        </div>
+        <h4>Asgaard Sofa</h4>
+        <p class="product-comp-price">Rs. 250,000.00</p>
+        <div class="product-comp-rating-row">
+          <span class="product-comp-score">4.7</span>
+          <div class="product-comp-stars">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star-half-stroke"></i>
+          </div>
+          <span class="product-comp-divider">|</span>
+          <span class="product-comp-reviews">204 Review</span>
+        </div>
+      </div>
+
+      <!-- Col 3: Product 2 (Outdoor Sofa Set) -->
+      <div class="product-comp-item-card">
+        <div class="product-comp-card-img">
+          <img src="./img/img-25.png" alt="Outdoor Sofa Set">
+        </div>
+        <h4>Outdoor Sofa Set</h4>
+        <p class="product-comp-price">Rs. 224,000.00</p>
+        <div class="product-comp-rating-row">
+          <span class="product-comp-score">4.2</span>
+          <div class="product-comp-stars">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+          </div>
+          <span class="product-comp-divider">|</span>
+          <span class="product-comp-reviews">145 Review</span>
+        </div>
+      </div>
+
+      <!-- Col 4: Add A Product Dropdown -->
+      <div class="product-comp-add-dropdown-col">
+        <h4>Add A Product</h4>
+        <div class="product-comp-dropdown-box">
+          <span>Choose a Product</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Comparison Data Tables Section -->
+  <section class="product-comp-specs-section">
+    <div class="product-comp-container">
+
+      <!-- GENERAL TABLE -->
+      <div class="product-comp-table-block">
+        <h3>General</h3>
+        <div class="product-comp-row"><span class="label">Sales Package</span><span class="val1">1 sectional sofa</span><span class="val2">1 Three Seater, 2 Single Seater</span></div>
+        <div class="product-comp-row"><span class="label">Model Number</span><span class="val1">TFCBLSGRSB28</span><span class="val2">DTUBLSGRSE806</span></div>
+        <div class="product-comp-row"><span class="label">Secondary Material</span><span class="val1">Solid Wood</span><span class="val2">Solid Wood</span></div>
+        <div class="product-comp-row"><span class="label">Configuration</span><span class="val1">L-shaped</span><span class="val2">L-shaped</span></div>
+        <div class="product-comp-row"><span class="label">Upholstery Material</span><span class="val1">Fabric + Cotton</span><span class="val2">Fabric + Cotton</span></div>
+        <div class="product-comp-row"><span class="label">Upholstery Color</span><span class="val1">Bright Grey & Lion</span><span class="val2">Bright Grey & Lion</span></div>
+      </div>
+
+      <!-- PRODUCT TABLE -->
+      <div class="product-comp-table-block">
+        <h3>Product</h3>
+        <div class="product-comp-row"><span class="label">Filling Material</span><span class="val1">Foam</span><span class="val2">Matte</span></div>
+        <div class="product-comp-row"><span class="label">Finish Type</span><span class="val1">Bright Grey & Lion</span><span class="val2">Bright Grey & Lion</span></div>
+        <div class="product-comp-row"><span class="label">Adjustable Headrest</span><span class="val1">No</span><span class="val2">Yes</span></div>
+        <div class="product-comp-row"><span class="label">Maximum Load Capacity</span><span class="val1">280 KG</span><span class="val2">300 KG</span></div>
+        <div class="product-comp-row"><span class="label">Origin of Manufacture</span><span class="val1">India</span><span class="val2">India</span></div>
+      </div>
+
+      <!-- DIMENSIONS TABLE -->
+      <div class="product-comp-table-block">
+        <h3>Dimensions</h3>
+        <div class="product-comp-row"><span class="label">Width</span><span class="val1">265.32 cm</span><span class="val2">265.32 cm</span></div>
+        <div class="product-comp-row"><span class="label">Height</span><span class="val1">76 cm</span><span class="val2">76 cm</span></div>
+        <div class="product-comp-row"><span class="label">Depth</span><span class="val1">167.76 cm</span><span class="val2">167.76 cm</span></div>
+        <div class="product-comp-row"><span class="label">Weight</span><span class="val1">45 KG</span><span class="val2">65 KG</span></div>
+        <div class="product-comp-row"><span class="label">Seat Height</span><span class="val1">41.52 cm</span><span class="val2">41.52 cm</span></div>
+        <div class="product-comp-row"><span class="label">Leg Height</span><span class="val1">5.46 cm</span><span class="val2">5.46 cm</span></div>
+      </div>
+
+      <!-- WARRANTY TABLE -->
+      <div class="product-comp-table-block">
+        <h3>Warranty</h3>
+        <div class="product-comp-row"><span class="label">Warranty Summary</span><span class="val1">1 Year Manufacturing Warranty</span><span class="val2">1.2 Year Manufacturing Warranty</span></div>
+        <div class="product-comp-row"><span class="label">Warranty Service Type</span><span class="val1">For Warranty Claims or Any Product Related Issues Please Email at operations@furniro.com</span><span class="val2">For Warranty Claims or Any Product Related Issues Please Email at support@jays.com</span></div>
+        <div class="product-comp-row"><span class="label">Covered in Warranty</span><span class="val1">Warranty Against Manufacturing Defect</span><span class="val2">Warranty of the product is limited to manufacturing defects only.</span></div>
+        <div class="product-comp-row"><span class="label">Not Covered in Warranty</span><span class="val1">The Warranty Does Not Cover Damages Due To Usage Of The Product Beyond Its Intended Use And Wear & Tear In The Natural Course Of Product Usage.</span><span class="val2">The Warranty Does Not Cover Damages Due To Usage Of The Product Beyond Its Intended Use And Wear & Tear In The Natural Course Of Product Usage.</span></div>
+        <div class="product-comp-row"><span class="label">Domestic Warranty</span><span class="val1">1 Year</span><span class="val2">3 Months</span></div>
+        
+        <!-- Cart Action Buttons Row -->
+        <div class="product-comp-row action-row">
+          <span class="label"></span>
+          <div class="val1"><button class="product-comp-cart-btn">Add To Cart</button></div>
+          <div class="val2"><button class="product-comp-cart-btn">Add To Cart</button></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Features Highlight Bar -->
+  <section class="product-comp-features-bar">
+    <div class="product-comp-features-container">
+      <div class="product-comp-feature-box">
+        <i class="fa-solid fa-trophy"></i>
+        <div>
+          <h4>High Quality</h4>
+          <p>crafted from top materials</p>
+        </div>
+      </div>
+      <div class="product-comp-feature-box">
+        <i class="fa-solid fa-shield-halved"></i>
+        <div>
+          <h4>Warranty Protection</h4>
+          <p>Over 2 years</p>
+        </div>
+      </div>
+      <div class="product-comp-feature-box">
+        <i class="fa-solid fa-box-open"></i>
+        <div>
+          <h4>Free Shipping</h4>
+          <p>Order over 150 $</p>
+        </div>
+      </div>
+      <div class="product-comp-feature-box">
+        <i class="fa-solid fa-headset"></i>
+        <div>
+          <h4>24 / 7 Support</h4>
+          <p>Dedicated support</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="product-comp-footer">
+    <div class="product-comp-footer-container">
+      <div class="product-comp-footer-col brand">
+        <h3>Funiro.</h3>
+        <p>400 University Drive Suite 200 Coral Gables,<br>FL 33134 USA</p>
+      </div>
+      <div class="product-comp-footer-col">
+        <h4>Links</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Shop</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="product-comp-footer-col">
+        <h4>Help</h4>
+        <ul>
+          <li><a href="#">Payment Options</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Privacy Policies</a></li>
+        </ul>
+      </div>
+      <div class="product-comp-footer-col newsletter">
+        <h4>Newsletter</h4>
+        <form>
+          <input type="email" placeholder="Enter Your Email Address"required>
+          <button type="submit">SUBSCRIBE</button>
+        </form>
+      </div>
+    </div>
+    <div class="product-comp-footer-bottom">
+      <p>2023 furino. All rights reserved</p>
+    </div>
+  </footer>
+</div>
+
+
+  <!-- Cart Drawer Overlay -->
+   <div class="cart-sidebar-overlay" id="cart-drawer">
+       <div class="cart-sidebar-drawer">
+         <div class="drawer-header">
+           <h3>Shopping Cart</h3>
+           <button class="close-drawer-btn" id="close-cart-btn">
+               <i class="fa-solid fa-bag-shopping" style="color: #9F9F9F;"></i>
+           </button>
+         </div>
+         <hr class="drawer-divider">
+         
+         <div class="drawer-items-list">
+           <!-- Cart Item 1 -->
+           <div class="drawer-item">
+             <div class="drawer-item-img">
+               <img src="./img/img-29.png" alt="Syltherine">
+             </div>
+             <div class="drawer-item-details">
+               <h4>Syltherine</h4>
+               <p>1 <span class="multiply-sign">X</span> <span class="price-highlight">Rs. 250,000.00</span></p>
+             </div>
+             <button class="drawer-delete"><i class="fa-solid fa-circle-xmark"></i></button>
+           </div>
+
+           <!-- Cart Item 2 -->
+           <div class="drawer-item">
+             <div class="drawer-item-img">
+               <img src="./img/img-32.jpeg" alt="Leviosa">
+             </div>
+             <div class="drawer-item-details">
+               <h4>Leviosa</h4>
+               <p>1 <span class="multiply-sign">X</span> <span class="price-highlight">Rs. 270,000.00</span></p>
+             </div>
+             <button class="drawer-delete"><i class="fa-solid fa-circle-xmark"></i></button>
+           </div>
+         </div>
+
+         <div class="drawer-footer-section">
+           <div class="drawer-subtotal-row">
+             <span>Subtotal</span>
+             <span class="subtotal-amount">Rs. 520,000.00</span>
+           </div>
+           <hr class="drawer-divider-bottom">
+           <div class="drawer-buttons-row">
+             <a href="#" class="drawer-btn">Cart</a>
+             <a href="#" class="drawer-btn">Checkout</a>
+             <a href="#" class="drawer-btn">Comparison</a>
+           </div>
+         </div>
+       </div>
+   </div>
+
+<script defer src="product comparison.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>figma - Shop</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="shop.css">
+</head>
+<body>
+ 
+   <!-- SECTION 1: Header / Navbar -->
+   <header class="navbar">
+       <div class="logo-container">
+           <img src="./img/img-1.png" alt="logo" class="logo-icon">
+           <span class="logo-text">Furniro</span>
+       </div>
+
+       <!-- Mobile Dropdown Wrapper-->
+       <div class="nav-menu-wrapper" id="navMenu">
+           <nav class="nav-links">
+               <a href="./index.html">Home</a>
+               <a href="./shop.html">Shop</a>
+               <a href="./about.html">About</a>
+               <a href="./contact.html">Contact</a>
+           </nav>
+           <div class="nav-icons">
+               <a href="#"><i class="fa-regular fa-user"></i></a>
+               <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+               <a href="#"><i class="fa-regular fa-heart"></i></a>
+               <!-- Added ID to Cart Icon -->
+               <a href="javascript:void(0)" id="cart-icon"><i class="fa-solid fa-cart-shopping"></i></a>
+           </div>
+       </div>
+
+       <!-- Hamburger Button -->
+       <button class="hamburger-btn" id="menuToggle" aria-label="Toggle Navigation">
+           <span></span>
+           <span></span>
+           <span></span>
+       </button>
+   </header>
+
+   <!-- Cart Drawer Overlay -->
+   <div class="cart-sidebar-overlay" id="cart-drawer">
+       <div class="cart-sidebar-drawer">
+         <div class="drawer-header">
+           <h3>Shopping Cart</h3>
+           <button class="close-drawer-btn" id="close-cart-btn">
+               <i class="fa-solid fa-bag-shopping" style="color: #9F9F9F;"></i>
+           </button>
+         </div>
+         <hr class="drawer-divider">
+         
+         <div class="drawer-items-list">
+           <!-- Cart Item 1 -->
+           <div class="drawer-item">
+             <div class="drawer-item-img">
+               <img src="./img/img-29.png" alt="Syltherine">
+             </div>
+             <div class="drawer-item-details">
+               <h4>Syltherine</h4>
+               <p>1 <span class="multiply-sign">X</span> <span class="price-highlight">Rs. 250,000.00</span></p>
+             </div>
+             <button class="drawer-delete"><i class="fa-solid fa-circle-xmark"></i></button>
+           </div>
+
+           <!-- Cart Item 2 -->
+           <div class="drawer-item">
+             <div class="drawer-item-img">
+               <img src="./img/img-32.jpeg" alt="Leviosa">
+             </div>
+             <div class="drawer-item-details">
+               <h4>Leviosa</h4>
+               <p>1 <span class="multiply-sign">X</span> <span class="price-highlight">Rs. 270,000.00</span></p>
+             </div>
+             <button class="drawer-delete"><i class="fa-solid fa-circle-xmark"></i></button>
+           </div>
+         </div>
+
+         <div class="drawer-footer-section">
+           <div class="drawer-subtotal-row">
+             <span>Subtotal</span>
+             <span class="subtotal-amount">Rs. 520,000.00</span>
+           </div>
+           <hr class="drawer-divider-bottom">
+           <div class="drawer-buttons-row">
+             <a href="#" class="drawer-btn">Cart</a>
+             <a href="#" class="drawer-btn">Checkout</a>
+             <a href="#" class="drawer-btn">Comparison</a>
+           </div>
+         </div>
+       </div>
+   </div>
+
+    <!-- Shop Header Banner Section -->
+  <section class="shop-banner">
+    <div class="banner-content">
+      <h1>Shop</h1>
+      <p><span>Home</span> &gt; Shop</p>
+    </div>
+  </section>
+
+  <!-- Filter & Controls Bar Section -->
+  <section class="shop-filter-bar">
+    <div class="filter-left">
+      <button class="filter-btn">
+        <svg class="icon" width="19" height="15" viewBox="0 0 19 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 1.5H19M2 7.5H17M5 13.5H14" stroke="black" stroke-width="2" stroke-linecap="round"/>
+        </svg> 
+        Filter
+      </button>
+      <button class="icon-btn">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="8" height="8" fill="black"/>
+          <rect x="12" width="8" height="8" fill="black"/>
+          <rect y="12" width="8" height="8" fill="black"/>
+          <rect x="12" y="12" width="8" height="8" fill="black"/>
+        </svg>
+      </button>
+      <button class="icon-btn">
+        <svg width="22" height="19" viewBox="0 0 22 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 1H5V6H0V1ZM7 2H22V5H7V2ZM0 7H5V12H0V7ZM7 8H22V11H7V8ZM0 13H5V18H0V13ZM7 14H22V17H7V14Z" fill="black"/>
+        </svg>
+      </button>
+      <span class="divider"></span>
+      <p class="results-text">Showing 1–16 of 32 results</p>
+    </div>
+    
+    <div class="filter-right">
+      <div class="control-group">
+        <label>Show</label>
+        <span class="control-box">16</span>
+      </div>
+      <div class="control-group">
+        <label>Short by</label>
+        <span class="control-box default-box">Default</span>
+      </div>
+    </div>
+  </section>
+
+<section class="product-section">
+  <div class="product-grid">
+    
+    <!-- Row 1, Card 1 -->
+    <div class="product-card">
+      <div class="product-image-box">
+        <img src="./img/img-23.png" alt="Syltherine">
+        <span class="badge discount">-30%</span>
+      </div>
+      <div class="product-details">
+        <h3>Syltherine</h3>
+        <p class="product-cat">Stylish cafe chair</p>
+        <div class="price-box">
+          <span class="current-price">Rp 2.500.000</span>
+          <span class="old-price">Rp 3.500.000</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Row 1, Card 2 -->
+    <div class="product-card">
+      <div class="product-image-box">
+        <img src="./img/WhatsApp Image 2026-07-22 at 9.10.57 AM.jpeg" alt="Leviosa">
+        <div class="product-overlay always-show">
+          <button class="add-to-cart-btn">Add to cart</button>
+          <div class="overlay-actions">
+            <span><i class="fa-solid fa-share-nodes"></i> Share</span>
+            <span><i class="fa-solid fa-right-left"></i> Compare</span>
+            <span><i class="fa-regular fa-heart"></i> Like</span>
+          </div>
+        </div>
+      </div>
+      <div class="product-details">
+        <h3>Leviosa</h3>
+        <p class="product-cat">Stylish cafe chair</p>
+        <div class="price-box">
+          <span class="current-price">Rp 2.500.000</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Row 1, Card 3 -->
+    <div class="product-card">
+      <div class="product-image-box">
+        <img src="./img/image 7 (2).png" alt="Lolito">
+        <span class="badge discount">-50%</span>
+      </div>
+      <div class="product-details">
+        <h3>Lolito</h3>
+        <p class="product-cat">Luxury big sofa</p>
+        <div class="price-box">
+          <span class="current-price">Rp 7.000.000</span>
+          <span class="old-price">Rp 14.000.000</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Row 1, Card 4 -->
+    <div class="product-card">
+      <div class="product-image-box">
+        <img src="./img/Images.png" alt="Respira">
+        <span class="badge new">New</span>
+      </div>
+      <div class="product-details">
+        <h3>Respira</h3>
+        <p class="product-cat">Outdoor bar table and stool</p>
+        <div class="price-box">
+          <span class="current-price">Rp 500.000</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Row 2 -->
+    <div class="product-card">
+      <div class="product-image-box"><img src="./img/img-23.png" alt="Syltherine"><span class="badge discount">-30%</span></div>
+      <div class="product-details"><h3>Syltherine</h3><p class="product-cat">Stylish cafe chair</p><div class="price-box"><span class="current-price">Rp 2.500.000</span><span class="old-price">Rp 3.500.000</span></div></div>
+    </div>
+    <div class="product-card">
+      <div class="product-image-box"><img src="./img/WhatsApp Image 2026-07-22 at 9.10.57 AM.jpeg" alt="Leviosa"></div>
+      <div class="product-details"><h3>Leviosa</h3><p class="product-cat">Stylish cafe chair</p><div class="price-box"><span class="current-price">Rp 2.500.000</span></div></div>
+    </div>
+    <div class="product-card">
+      <div class="product-image-box"><img src="./img/image 7 (2).png" alt="Lolito"><span class="badge discount">-50%</span></div>
+      <div class="product-details"><h3>Lolito</h3><p class="product-cat">Luxury big sofa</p><div class="price-box"><span class="current-price">Rp 7.000.000</span><span class="old-price">Rp 14.000.000</span></div></div>
+    </div>
+    <div class="product-card">
+      <div class="product-image-box"><img src="./img/Images.png" alt="Respira"><span class="badge new">New</span></div>
+      <div class="product-details"><h3>Respira</h3><p class="product-cat">Outdoor bar table and stool</p><div class="price-box"><span class="current-price">Rp 500.000</span></div></div>
+    </div>
+
+    <!-- Row 3 -->
+    <div class="product-card">
+      <div class="product-image-box"><img src="./img/img-23.png" alt="Syltherine"><span class="badge discount">-30%</span></div>
+      <div class="product-details"><h3>Syltherine</h3><p class="product-cat">Stylish cafe chair</p><div class="price-box"><span class="current-price">Rp 2.500.000</span><span class="old-price">Rp 3.500.000</span></div></div>
+    </div>
+    <div class="product-card">
+      <div class="product-image-box"><img src="./img/WhatsApp Image 2026-07-22 at 9.10.57 AM.jpeg" alt="Leviosa"></div>
+      <div class="product-details"><h3>Leviosa</h3><p class="product-cat">Stylish cafe chair</p><div class="price-box"><span class="current-price">Rp 2.500.000</span></div></div>
+    </div>
+    <div class="product-card">
+      <div class="product-image-box"><img src="./img/image 7 (2).png" alt="Lolito"><span class="badge discount">-50%</span></div>
+      <div class="product-details"><h3>Lolito</h3><p class="product-cat">Luxury big sofa</p><div class="price-box"><span class="current-price">Rp 7.000.000</span><span class="old-price">Rp 14.000.000</span></div></div>
+    </div>
+    <div class="product-card">
+      <div class="product-image-box"><img src="./img/Images.png" alt="Respira"><span class="badge new">New</span></div>
+      <div class="product-details"><h3>Respira</h3><p class="product-cat">Outdoor bar table and stool</p><div class="price-box"><span class="current-price">Rp 500.000</span></div></div>
+    </div>
+
+    <!-- Row 4 -->
+    <div class="product-card">
+      <div class="product-image-box"><img src="./img/img-23.png" alt="Syltherine"><span class="badge discount">-30%</span></div>
+      <div class="product-details"><h3>Syltherine</h3><p class="product-cat">Stylish cafe chair</p><div class="price-box"><span class="current-price">Rp 2.500.000</span><span class="old-price">Rp 3.500.000</span></div></div>
+    </div>
+    <div class="product-card">
+      <div class="product-image-box"><img src="./img/WhatsApp Image 2026-07-22 at 9.10.57 AM.jpeg" alt="Leviosa"></div>
+      <div class="product-details"><h3>Leviosa</h3><p class="product-cat">Stylish cafe chair</p><div class="price-box"><span class="current-price">Rp 2.500.000</span></div></div>
+    </div>
+    <div class="product-card">
+      <div class="product-image-box"><img src="./img/image 7 (2).png" alt="Lolito"><span class="badge discount">-50%</span></div>
+      <div class="product-details"><h3>Lolito</h3><p class="product-cat">Luxury big sofa</p><div class="price-box"><span class="current-price">Rp 7.000.000</span><span class="old-price">Rp 14.000.000</span></div></div>
+    </div>
+    <div class="product-card">
+      <div class="product-image-box"><img src="./img/Images.png" alt="Respira"><span class="badge new">New</span></div>
+      <div class="product-details"><h3>Respira</h3><p class="product-cat">Outdoor bar table and stool</p><div class="price-box"><span class="current-price">Rp 500.000</span></div></div>
+    </div>
+
+  </div>
+
+  <!-- Pagination -->
+  <div class="pagination">
+    <button class="page-btn active">1</button>
+    <button class="page-btn">2</button>
+    <button class="page-btn">3</button>
+    <button class="page-btn next-btn">Next</button>
+  </div>
+</section>
+
+<!-- 1. Features Bar Section  -->
+  <section class="features-bar">
+    <div class="features-container">
+      
+      <div class="feature-item">
+        <i class="fa-solid fa-trophy"></i>
+        <div class="feature-text">
+          <h4>High Quality</h4>
+          <p>crafted from top materials</p>
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <i class="fa-regular fa-circle-check"></i>
+        <div class="feature-text">
+          <h4>Warranty Protection</h4>
+          <p>Over 2 years</p>
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <i class="fa-solid fa-box-open"></i>
+        <div class="feature-text">
+          <h4>Free Shipping</h4>
+          <p>Order over 150 $</p>
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <i class="fa-solid fa-headset"></i>
+        <div class="feature-text">
+          <h4>24 / 7 Support</h4>
+          <p>Dedicated support</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 2. Main Footer Section -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      
+      <!-- Column 1: Brand & Address -->
+      <div class="footer-col brand-col">
+        <h2>Funiro.</h2>
+        <p class="address">
+          400 University Drive Suite 200 Coral Gables,<br>
+          FL 33134 USA
+        </p>
+      </div>
+
+      <!-- Column 2: Links -->
+      <div class="footer-col">
+        <h3>Links</h3>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Shop</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Help -->
+      <div class="footer-col">
+        <h3>Help</h3>
+        <ul>
+          <li><a href="#">Payment Options</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Privacy Policies</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Newsletter -->
+      <div class="footer-col newsletter-col">
+        <h3>Newsletter</h3>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter Your Email Address" required>
+          <button type="submit">SUBSCRIBE</button>
+        </form>
+      </div>
+
+    </div>
+
+    <!-- Bottom Copyright Line -->
+    <div class="footer-bottom">
+      <p>2023 furino. All rights reserved</p>
+    </div>
+  </footer>
+
+    <script defer src="shop.js"></script>
+</body>
+</html>

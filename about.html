@@ -1,0 +1,317 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>figma - Blog / About</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="about.css">
+</head>
+<body>
+
+<div class="prod-detail-page-scope">
+
+   <!-- SECTION 1: Header / Navbar -->
+<header class="navbar">
+    <div class="logo-container">
+        <img src="./img/img-1.png" alt="logo" class="logo-icon">
+        <span class="logo-text">Furniro</span>
+    </div>
+
+    <!-- Mobile Dropdown Wrapper -->
+    <div class="nav-menu-wrapper" id="navMenu">
+        <nav class="nav-links">
+            <a href="./index.html">Home</a>
+            <a href="./shop.html">Shop</a>
+            <a href="./about.html">About</a>
+            <a href="./contact.html">Contact</a>
+        </nav>
+        <div class="nav-icons">
+            <a href="#"><i class="fa-regular fa-user"></i></a>
+            <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+            <a href="#"><i class="fa-regular fa-heart"></i></a>
+            <!-- Added ID to Cart Icon -->
+            <a href="javascript:void(0)" id="cart-icon"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+    </div>
+
+    <!-- Hamburger Button-->
+    <button class="hamburger-btn" id="menuToggle" aria-label="Toggle Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+</header>
+
+   <!-- Cart Drawer Overlay -->
+   <div class="cart-sidebar-overlay" id="cart-drawer">
+       <div class="cart-sidebar-drawer">
+         <div class="drawer-header">
+           <h3>Shopping Cart</h3>
+           <button class="close-drawer-btn" id="close-cart-btn">
+               <i class="fa-solid fa-bag-shopping" style="color: #9F9F9F;"></i>
+           </button>
+         </div>
+         <hr class="drawer-divider">
+         
+         <div class="drawer-items-list">
+           <!-- Cart Item 1 -->
+           <div class="drawer-item">
+             <div class="drawer-item-img">
+               <img src="./img/img-29.png" alt="Asgaard sofa">
+             </div>
+             <div class="drawer-item-details">
+               <h4>Asgaard sofa</h4>
+               <p>1 <span class="multiply-sign">X</span> <span class="price-highlight">Rs. 250,000.00</span></p>
+             </div>
+             <button class="drawer-delete"><i class="fa-solid fa-circle-xmark"></i></button>
+           </div>
+
+           <!-- Cart Item 2 -->
+           <div class="drawer-item">
+             <div class="drawer-item-img">
+               <img src="./img/img-32.jpeg" alt="Casaliving Wood">
+             </div>
+             <div class="drawer-item-details">
+               <h4>Casaliving Wood</h4>
+               <p>1 <span class="multiply-sign">X</span> <span class="price-highlight">Rs. 270,000.00</span></p>
+             </div>
+             <button class="drawer-delete"><i class="fa-solid fa-circle-xmark"></i></button>
+           </div>
+         </div>
+
+         <div class="drawer-footer-section">
+           <div class="drawer-subtotal-row">
+             <span>Subtotal</span>
+             <span class="subtotal-amount">Rs. 520,000.00</span>
+           </div>
+           <hr class="drawer-divider-bottom">
+           <div class="drawer-buttons-row">
+             <a href="#" class="drawer-btn">Cart</a>
+             <a href="#" class="drawer-btn">Checkout</a>
+             <a href="#" class="drawer-btn">Comparison</a>
+           </div>
+         </div>
+       </div>
+   </div>
+
+  <!-- Page Banner Section -->
+  <section class="blog-banner-section">
+    <div class="blog-banner-content">
+      <img src="./img/img-1.png" alt="Logo">
+      <h1>Blog</h1>
+      <p><a href="#">Home</a> &gt; <span>Blog</span></p>
+    </div>
+  </section>
+
+  <!-- Main Blog Section -->
+  <section class="blog-main-section">
+    <div class="blog-container">
+      
+      <!-- Left Column: Blog Posts List -->
+      <div class="blog-posts-col">
+        
+        <!-- Blog Post 1 -->
+        <article class="blog-card">
+          <div class="blog-card-img">
+            <img src="./img/img-38.png" alt="Going all-in with millennial design">
+          </div>
+          <div class="blog-meta">
+            <span><i class="fa-solid fa-user"></i> Admin</span>
+            <span><i class="fa-solid fa-calendar-days"></i> 14 Oct 2022</span>
+            <span><i class="fa-solid fa-tag"></i> Wood</span>
+          </div>
+          <h2>Going all-in with millennial design</h2>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Mus mauris vitae ultricies leo integer malesuada nunc. In nulla posuere sollicitudin aliquam ultrices. Morbi blandit cursus risus at ultrices mi tempus imperdiet. Libero enim sed faucibus turpis in. Cursus mattis molestie a iaculis at erat pellentesque adipiscing. Dignissim cras tincidunt lobortis feugiat vivamus at augue eget arcu dictum.</p>
+          <a href="#" class="read-more-link">Read more</a>
+        </article>
+
+        <!-- Blog Post 2 -->
+        <article class="blog-card">
+          <div class="blog-card-img">
+            <img src="./img/img-39.png" alt="Exploring new ways of decorating">
+          </div>
+          <div class="blog-meta">
+            <span><i class="fa-solid fa-user"></i> Admin</span>
+            <span><i class="fa-solid fa-calendar-days"></i> 14 Oct 2022</span>
+            <span><i class="fa-solid fa-tag"></i> Handmade</span>
+          </div>
+          <h2>Exploring new ways of decorating</h2>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Mus mauris vitae ultricies leo integer malesuada nunc. In nulla posuere sollicitudin aliquam ultrices. Morbi blandit cursus risus at ultrices mi tempus imperdiet. Libero enim sed faucibus turpis in. Cursus mattis molestie a iaculis at erat pellentesque adipiscing. Dignissim cras tincidunt lobortis feugiat vivamus at augue eget arcu dictum.</p>
+          <a href="#" class="read-more-link">Read more</a>
+        </article>
+
+        <!-- Blog Post 3 -->
+        <article class="blog-card">
+          <div class="blog-card-img">
+            <img src="./img/img-40.png" alt="Handmade pieces that took time to make">
+          </div>
+          <div class="blog-meta">
+            <span><i class="fa-solid fa-user"></i> Admin</span>
+            <span><i class="fa-solid fa-calendar-days"></i> 14 Oct 2022</span>
+            <span><i class="fa-solid fa-tag"></i> Wood</span>
+          </div>
+          <h2>Handmade pieces that took time to make</h2>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Mus mauris vitae ultricies leo integer malesuada nunc. In nulla posuere sollicitudin aliquam ultrices. Morbi blandit cursus risus at ultrices mi tempus imperdiet. Libero enim sed faucibus turpis in. Cursus mattis molestie a iaculis at erat pellentesque adipiscing. Dignissim cras tincidunt lobortis feugiat vivamus at augue eget arcu dictum.</p>
+          <a href="#" class="read-more-link">Read more</a>
+        </article>
+
+        <!-- Pagination -->
+        <div class="blog-pagination">
+          <a href="#" class="page-btn active">1</a>
+          <a href="#" class="page-btn">2</a>
+          <a href="#" class="page-btn">3</a>
+          <a href="#" class="page-btn next">Next</a>
+        </div>
+
+      </div>
+
+      <!-- Right Column: Sidebar -->
+      <aside class="blog-sidebar">
+        
+        <!-- Search Widget -->
+        <div class="sidebar-search-box">
+          <input type="text" placeholder="">
+          <button><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+
+        <!-- Categories Widget -->
+        <div class="sidebar-widget">
+          <h3>Categories</h3>
+          <ul class="categories-list">
+            <li><a href="#">Crafts <span>2</span></a></li>
+            <li><a href="#">Design <span>8</span></a></li>
+            <li><a href="#">Handmade <span>7</span></a></li>
+            <li><a href="#">Interior <span>1</span></a></li>
+            <li><a href="#">Wood <span>6</span></a></li>
+          </ul>
+        </div>
+
+        <!-- Recent Posts Widget -->
+        <div class="sidebar-widget">
+          <h3>Recent Posts</h3>
+          <div class="recent-posts-list">
+            
+            <div class="recent-post-item">
+              <img src="./img/img-33.png" alt="Post">
+              <div class="recent-post-info">
+                <h4><a href="#">Going all-in with millennial design</a></h4>
+                <span>03 Aug 2022</span>
+              </div>
+            </div>
+
+            <div class="recent-post-item">
+              <img src="./img/img-34.png" alt="Post">
+              <div class="recent-post-info">
+                <h4><a href="#">Exploring new ways of decorating</a></h4>
+                <span>03 Aug 2022</span>
+              </div>
+            </div>
+
+            <div class="recent-post-item">
+              <img src="./img/img-35.png" alt="Post">
+              <div class="recent-post-info">
+                <h4><a href="#">Handmade pieces that took time to make</a></h4>
+                <span>03 Aug 2022</span>
+              </div>
+            </div>
+
+            <div class="recent-post-item">
+              <img src="./img/img-36.png" alt="Post">
+              <div class="recent-post-info">
+                <h4><a href="#">Modern home design in 2022</a></h4>
+                <span>03 Aug 2022</span>
+              </div>
+            </div>
+
+            <div class="recent-post-item">
+              <img src="./img/img-37.png" alt="Post">
+              <div class="recent-post-info">
+                <h4><a href="#">Colorful office redesign</a></h4>
+                <span>03 Aug 2022</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </aside>
+
+    </div>
+  </section>
+
+  <!-- Features Highlight Bar -->
+  <section class="prod-detail-features-bar">
+    <div class="prod-detail-features-container">
+      <div class="prod-detail-feature-box">
+        <i class="fa-solid fa-trophy"></i>
+        <div>
+          <h4>High Quality</h4>
+          <p>crafted from top materials</p>
+        </div>
+      </div>
+      <div class="prod-detail-feature-box">
+        <i class="fa-solid fa-check-circle"></i>
+        <div>
+          <h4>Warranty Protection</h4>
+          <p>Over 2 years</p>
+        </div>
+      </div>
+      <div class="prod-detail-feature-box">
+        <i class="fa-solid fa-shipping-fast"></i>
+        <div>
+          <h4>Free Shipping</h4>
+          <p>Order over 150 $</p>
+        </div>
+      </div>
+      <div class="prod-detail-feature-box">
+        <i class="fa-solid fa-headset"></i>
+        <div>
+          <h4>24 / 7 Support</h4>
+          <p>Dedicated support</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="prod-detail-footer">
+    <div class="prod-detail-footer-container">
+      <div class="prod-detail-footer-col brand">
+        <h3>Furniro.</h3>
+        <p>400 University Drive Suite 200 Coral Gables,<br>FL 33134 USA</p>
+      </div>
+      <div class="prod-detail-footer-col">
+        <h4>Links</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Shop</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="prod-detail-footer-col">
+        <h4>Help</h4>
+        <ul>
+          <li><a href="#">Payment Options</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Privacy Policies</a></li>
+        </ul>
+      </div>
+      <div class="prod-detail-footer-col newsletter">
+        <h4>Newsletter</h4>
+        <form>
+          <input type="email" placeholder="Enter Your Email Address"required>
+          <button type="submit">SUBSCRIBE</button>
+        </form>
+      </div>
+    </div>
+    <div class="prod-detail-footer-bottom">
+      <p>2023 furino. All rights reserved</p>
+    </div>
+  </footer>
+</div>
+
+    <script defer src="about.js"></script>
+</body>
+</html>

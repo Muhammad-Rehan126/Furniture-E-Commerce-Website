@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>figma</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="cart.css">
+
+</head>
+<body>
+<!-- SECTION 1: Header / Navbar -->
+<header class="navbar">
+    <div class="logo-container">
+        <img src="./img/img-1.png" alt="logo" class="logo-icon">
+        <span class="logo-text">Furniro</span>
+    </div>
+
+    <!-- Mobile Dropdown Wrapper -->
+    <div class="nav-menu-wrapper" id="navMenu">
+        <nav class="nav-links">
+            <span class="active">Home</span>
+            <span>Shop</span>
+            <span>About</span>
+            <span>Contact</span>
+        </nav>
+        <div class="nav-icons">
+            <a href="#"><i class="fa-regular fa-user"></i></a>
+            <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+            <a href="#"><i class="fa-regular fa-heart"></i></a>
+            <!-- Cart Icon (ID added) -->
+            <a href="javascript:void(0)" id="cart-icon"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+    </div>
+
+    <!-- Hamburger Button -->
+    <button class="hamburger-btn" id="menuToggle" aria-label="Toggle Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+</header>
+
+
+  <!-- Banner Section with Background Image -->
+  <section class="banner-section">
+    <div class="banner-content">
+      <img src="./img/img-1.png" alt="Logo">
+      <h1>Cart</h1>
+      <p><a href="#">Home</a> &gt; <span>Cart</span></p>
+    </div>
+  </section>
+
+  <!-- Cart Content Section -->
+  <section class="cart-section">
+    <div class="cart-wrapper">
+      
+      <!-- Cart Table -->
+      <div class="cart-table-container">
+        <table class="cart-table">
+          <thead>
+            <tr>
+              <th>Product</th>
+              <th>Price</th>
+              <th>Quantity</th>
+              <th>Subtotal</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="product-td">
+                <img src="./img/img-29.png" alt="Asgaard sofa" class="product-thumb">
+                <span>Asgaard sofa</span>
+              </td>
+              <td class="price">Rs. 250,000.00</td>
+              <td><input type="number" value="1" class="qty-input"></td>
+              <td class="subtotal">Rs. 250,000.00</td>
+              <td><button class="remove-btn"><i class="fa-solid fa-trash"></i></button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Cart Totals Box -->
+      <div class="cart-totals-box">
+        <h2>Cart Totals</h2>
+        <div class="totals-row">
+          <span>Subtotal</span>
+          <span class="amount">Rs. 250,000.00</span>
+        </div>
+        <div class="totals-row total">
+          <span>Total</span>
+          <span class="amount-total">Rs. 250,000.00</span>
+        </div>
+        <a href="#" class="checkout-btn">Check Out</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Features Bar -->
+  <section class="features-bar">
+    <div class="features-container">
+      <div class="feature-item">
+        <i class="fa-solid fa-trophy"></i>
+        <div>
+          <h4>High Quality</h4>
+          <p>crafted from top materials</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <i class="fa-solid fa-check-circle"></i>
+        <div>
+          <h4>Warranty Protection</h4>
+          <p>Over 2 years</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <i class="fa-solid fa-shipping-fast"></i>
+        <div>
+          <h4>Free Shipping</h4>
+          <p>Order over 150 $</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <i class="fa-solid fa-headset"></i>
+        <div>
+          <h4>24 / 7 Support</h4>
+          <p>Dedicated support</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <h3>Furniro.</h3>
+        <p class="address">400 University Drive Suite 200 Coral Gables,<br>FL 33134 USA</p>
+      </div>
+      <div class="footer-col">
+        <h4>Links</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Shop</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Help</h4>
+        <ul>
+          <li><a href="#">Payment Options</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Privacy Policies</a></li>
+        </ul>
+      </div>
+      <div class="footer-col newsletter">
+        <h4>Newsletter</h4>
+        <form>
+          <input type="email" placeholder="Enter Your Email Address" required>
+          <button type="submit">SUBSCRIBE</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>2023 furino. All rights reserved</p>
+    </div>
+  </footer>
+  <!-- Cart Drawer Overlay -->
+   <div class="cart-sidebar-overlay" id="cart-drawer">
+       <div class="cart-sidebar-drawer">
+         <div class="drawer-header">
+           <h3>Shopping Cart</h3>
+           <button class="close-drawer-btn" id="close-cart-btn">
+               <i class="fa-solid fa-bag-shopping" style="color: #9F9F9F;"></i>
+           </button>
+         </div>
+         <hr class="drawer-divider">
+         
+         <div class="drawer-items-list">
+           <!-- Cart Item 1 -->
+           <div class="drawer-item">
+             <div class="drawer-item-img">
+               <img src="./img/img-29.png" alt="Syltherine">
+             </div>
+             <div class="drawer-item-details">
+               <h4>Syltherine</h4>
+               <p>1 <span class="multiply-sign">X</span> <span class="price-highlight">Rs. 250,000.00</span></p>
+             </div>
+             <button class="drawer-delete"><i class="fa-solid fa-circle-xmark"></i></button>
+           </div>
+
+           <!-- Cart Item 2 -->
+           <div class="drawer-item">
+             <div class="drawer-item-img">
+               <img src="./img/img-32.jpeg" alt="Leviosa">
+             </div>
+             <div class="drawer-item-details">
+               <h4>Leviosa</h4>
+               <p>1 <span class="multiply-sign">X</span> <span class="price-highlight">Rs. 270,000.00</span></p>
+             </div>
+             <button class="drawer-delete"><i class="fa-solid fa-circle-xmark"></i></button>
+           </div>
+         </div>
+
+         <div class="drawer-footer-section">
+           <div class="drawer-subtotal-row">
+             <span>Subtotal</span>
+             <span class="subtotal-amount">Rs. 520,000.00</span>
+           </div>
+           <hr class="drawer-divider-bottom">
+           <div class="drawer-buttons-row">
+             <a href="#" class="drawer-btn">Cart</a>
+             <a href="#" class="drawer-btn">Checkout</a>
+             <a href="#" class="drawer-btn">Comparison</a>
+           </div>
+         </div>
+       </div>
+   </div>
+
+  <script defer src="cart.js"></script>
+
+</body>
+</html>
